@@ -23,6 +23,13 @@ conform.setup({
         sh = { "shfmt" },
         bash = { "shfmt" },
         zsh = { "shfmt" },
+
+        -- Python
+        python = {
+            "ruff_organize_imports",
+            "ruff_format",
+            "ruff_fix",
+        },
     },
 
     format_on_save = {

@@ -10,6 +10,7 @@ require("plugins.treesitter")
 -- LSP: enable servers
 vim.lsp.enable({
     "bashls",
+    "basedpyright",
     "clangd",
     "gopls",
     "intelephense",
